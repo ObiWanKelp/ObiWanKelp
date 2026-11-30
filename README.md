@@ -1,8 +1,8 @@
-# Hi, I'm Aditya Sinsinwar 👋
+# Hi, I'm Aditya Sinsinwar 
 
-🎓 B.Tech Information Technology student at **Jaypee Institute of Information Technology**  
-📅 Expected graduation: **2028**  
-💻 Interested in full-stack development, computer vision, and data-driven applications
+ B.Tech Information Technology student at **Jaypee Institute of Information Technology**  
+ Expected graduation: **2028**  
+ Interested in full-stack development, computer vision, and data-driven applications
 
 I enjoy building practical software—from travel discovery platforms to computer vision pipelines for railway inspection.
 
